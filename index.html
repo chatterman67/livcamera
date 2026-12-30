@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111318">
+  <title>LivCamera — Minecraft Mod</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; background: #111318; color: #f4f5f7;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100%, 520px); text-align: center; }
+    .mark {
+      width: 64px; height: 64px; margin: 0 auto 26px; display: grid;
+      place-items: center; border-radius: 18px; background: #222831;
+      border: 1px solid #343c48; font-size: 30px;
+    }
+    h1 { margin: 0; font-size: clamp(34px, 8vw, 48px); letter-spacing: -2px; }
+    .sub { margin: 12px 0 30px; color: #a4abb6; font-size: 16px; line-height: 1.6; }
+    .panel {
+      padding: 24px; border: 1px solid #303640; border-radius: 18px;
+      background: #191d24; text-align: left;
+    }
+    .file { display: flex; align-items: center; gap: 13px; margin-bottom: 20px; }
+    .file-icon {
+      width: 44px; height: 44px; flex: 0 0 44px; display: grid;
+      place-items: center; border-radius: 12px; background: #252d38; font-size: 20px;
+    }
+    .filename { font-weight: 650; font-size: 14px; overflow-wrap: anywhere; }
+    .version { margin-top: 4px; color: #929ba8; font-size: 12px; }
+    a.download {
+      display: block; padding: 15px 18px; border-radius: 11px;
+      background: #70d59b; color: #102017; text-decoration: none;
+      text-align: center; font-weight: 750; transition: background .15s, transform .15s;
+    }
+    a.download:hover { background: #8ae5b0; transform: translateY(-1px); }
+    .note { margin: 17px 0 0; color: #7f8996; font-size: 12px; text-align: center; }
+    footer { margin-top: 28px; color: #68717e; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">⬡</div>
+    <h1>LivCamera</h1>
+    <p class="sub">A Minecraft mod. Download the latest file below.</p>
+    <section class="panel" aria-label="Mod download">
+      <div class="file">
+        <div class="file-icon" aria-hidden="true">📦</div>
+        <div>
+          <div class="filename">livcamera-1.0.0.jar</div>
+          <div class="version">Version 1.0.0 · Java mod file</div>
+        </div>
+      </div>
+      <a class="download" href="./livcamera-1.0.0.jar" download>Download mod</a>
+      <p class="note">Keep the .jar file intact when installing.</p>
+    </section>
+    <footer>LivCamera · Minecraft mod download</footer>
+  </main>
+</body>
+</html>
